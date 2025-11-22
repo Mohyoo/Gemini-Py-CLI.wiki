@@ -5,8 +5,8 @@
     + Make sure the AI response will be short or broken into parts.
     + Periodically, restart both your network adapter & chat session.
     + And **BANG!** you are a network hacker!
-3. The lower you set options (e.g: small history file size, faster typing effect), the better performance & network latency you get.
-4. For old consoles (e.g: Windows CMD), some features must be OFF for the program to function correctly (e.g: colors, ANSI codes, console width).
+3. The lower you set options (e.g: small history file size, quicker typing effect), the better performance & network latency you get.
+4. For old consoles (e.g: Windows CMD), some features must be OFF for the program to function correctly (e.g: colors, ANSI codes, console width < 80).
 
 ## Privacy Summary
 * If you want to help future visitors about privacy concerns, please help fulfill this page: [Gemini Terms](https://tosdr.org/en/service/7887).
