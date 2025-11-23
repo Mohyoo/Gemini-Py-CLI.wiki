@@ -19,7 +19,7 @@
     + Default Use (Free Tier): Google can use your prompts & AI responses to develop, improve, and train its models and services.
     + Your Data is Not Private by Default: If you are using the free Google AI Studio key, you have no guarantee that your data won't be used for training.
     + Data Ownership: You retain ownership of the content you create, but you grant Google a license to use it to operate the service.
-    + No Code Opt-Out: You cannot configure Google API python library to stop data collection or training usage for standard API keys.
+    + No Code Opt-Out: You cannot configure Google API's python library to stop data collection or training usage for standard API keys.
 
 2. Solution:
     + Vertex AI: The only guaranteed way to ensure your data is not used is to switch to Google Cloud Vertex AI. This is a feature of their enterprise/paid service tier.
