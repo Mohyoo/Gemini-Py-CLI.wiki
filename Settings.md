@@ -1,4 +1,4 @@
-Most settings are briefly -but enough- described- in both 'settings.py' & 'settings_manager.py'. <br>
+Most settings are briefly -but enough- described- in both 'settings.py' & 'settings_editor.py'. <br>
 Some specific settings have too many options to be listed there, see the following text files as a quick reference.
 
 ### Setting Name & Its Options List:
