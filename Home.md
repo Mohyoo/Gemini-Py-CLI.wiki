@@ -1,4 +1,4 @@
-*In the name of Allah, the Entirely Merciful, the Especially Merciful.*
+*In the name of Allah, the Entirely Merciful, the Especially Merciful*
 
 ## Usage Advices
 1. If you cancel a sent prompt earlier, Google will not receive it at all.
