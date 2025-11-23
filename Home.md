@@ -1,6 +1,6 @@
 *In the name of Allah, the Entirely Merciful, the Especially Merciful.*
 
-## Advices
+## Usage Advices
 1. If you cancel a sent prompt earlier, Google will not receive it at all.
 2. If you have a very slow internet that even browsers don't respond with:
     + Break your prompt into parts (< 100 characters).
