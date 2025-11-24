@@ -5,3 +5,4 @@ Some specific settings have too many options to be listed there, see the followi
 AI Model: [AI Models.txt](https://github.com/user-attachments/files/23697058/AI.Models.txt) <br>
 Prompt Highlighting: [Lexers Alisases.txt](https://github.com/user-attachments/files/23697059/Lexers.Alisases.txt) <br>
 Spinner Shape: [Spinner Shapes.txt](https://github.com/user-attachments/files/23697060/Spinner.Shapes.txt) <br>
+Hotkeys: [Key Bindings.png](https://github.com/user-attachments/assets/d96633b6-b5b9-4b9b-b54d-6eeda18bdcab) <br>
