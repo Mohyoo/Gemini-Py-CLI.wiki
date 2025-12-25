@@ -26,6 +26,7 @@
 4. For old consoles (e.g: Windows CMD), some features must be OFF for the program to function correctly (e.g: colors, ANSI codes, console width < 80).
 
 ## Problems
-+ Uploading feature is limited by google (not by me); for now they support standard files like text, PDF, images, etc; but not files like DOCX (Microsoft Office Word) for example; however, you can upload up to 2GB.
++ API is genuinely limited, you are not free to write too long texts, or upload too much files, everything you do is counted.
++ Uploading feature is limited by Google (not by me); for now they support standard files like text, PDF, images, etc; but not files like DOCX (Microsoft Office Word) for example; however, you can upload up to 2GB.
 + The command `/raw` is a fallback in case `/upload` fails, where the file content is sent-as without uploading & saving it to google servers; but it's limited to only 20MB.
 + Gemini responses are a bit limited; for example it can't generate images, and that's the API rule; also, it can send tables but if the console is too small they might not look organized.
