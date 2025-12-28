@@ -29,4 +29,5 @@
 + API is genuinely limited, you are not free to write too long texts, or upload too much files, everything you do is counted.
 + Uploading feature is limited by Google (not by me); for now they support standard files like text, images, PDF, etc... but not files like DOCX (Microsoft Office Word) for example; however, you can upload up to 2GB.
 + The command `/raw` is a fallback in case `/upload` fails, where the file content is sent-as without uploading & saving it to google servers; but it's limited to only 20MB.
-+ Gemini responses are a bit limited; for example it can't generate images, and that's the API rule; also, it can send tables but if the console is too small they might not look organized.
++ Gemini responses are a bit limited; for example it can send tables, but if the consoleis too narrow they might not look organized.
++ No image generation for the free tier; 'gemini-2.0-flash-preview-image-generation' was the only image generation model for free, but it was removed.
