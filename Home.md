@@ -23,7 +23,10 @@
     + Periodically, restart both your network adapter & chat session.
     + And **BANG!** you are a network hacker!
 3. The lower you set options (e.g: small history file size, simpler typing effect), the better performance & network latency you get.
-4. For old consoles (e.g: Windows CMD), some features must be OFF for the program to function correctly (e.g: colors, ANSI codes, console width < 80).
+
+## Advanced Usage Advices
+1. For old consoles (e.g: Windows CMD), some features must be OFF for the program to function correctly (e.g: colors, ANSI codes, console width < 80).
+2. Using /raw command can be more efficient than /upload command for short text files, because Gemini gives a higher priority to the prompt text.
 
 ## Problems
 + API is genuinely limited, you are not free to write too long texts, or upload too much files, everything you do is counted.
