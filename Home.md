@@ -27,6 +27,7 @@
 ## Advanced Usage Advices
 1. For old consoles (e.g: Windows CMD), some features must be OFF for the program to function correctly (e.g: colors, ANSI codes, console width < 80).
 2. Using /raw command can be more efficient than /upload command for short text files, because Gemini gives a higher priority to the prompt text.
+3. Before using /upload command with text-based files (e.g: SRT, RTF, CPP, etc), change their extension to '.txt' to avoid server rejection (it's very strict). Otherwise, you can send me your preferred file types and I'll deal with them.
 
 ## Problems
 + API is genuinely limited, you are not free to write too long texts, or upload too much files, everything you do is counted.
