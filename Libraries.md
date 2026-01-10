@@ -8,7 +8,7 @@ A library is just a piece of code; so instead of manually writing your needed co
 2. `prompt_toolkit`: ***Required*** to handle user input (yours); it adds features like custom hotkeys, bottom toolbar, prompt history, syntax highlighting, word suggestion, etc.
 3. `rich`: ***Required*** to handle rich text, mainly Gemini responses which are markdown-based; it adds colors, lines/tables, formatting, etc.
 
-### Optional: `pip pyperclip stop_words questionary tksvg resvg_py markdown tkinterweb json_repair`
+### Optional: `pip install pyperclip stop_words questionary tksvg resvg_py markdown tkinterweb json_repair`
 1. `pyperclip`: Needed to handle clipboard copy/paste; you won't be able to use CTRL-P, ALT-X or any clipboard feature in the program; CTRL-C, CTRL-X & CTRL-V will still work.
 2. `stop_words`: Used -at request- to compress user prompt (yours) by removing unnecessary stop words.
 3. `questionary`: Used to show & handle the options menu in `settings_editor.py`; only ***optional*** if you don't use `settings_editor.py`; thus, you'll have to edit `settings.py` manually.
