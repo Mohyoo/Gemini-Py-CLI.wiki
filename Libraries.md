@@ -8,7 +8,7 @@ A library is just a piece of code; so instead of manually writing your needed co
 2. `prompt_toolkit`: ***Required*** to handle user input (yours); it adds features like custom hotkeys, bottom toolbar, prompt history, syntax highlighting, word suggestion, etc.
 3. `rich`: ***Required*** to handle rich text, mainly Gemini responses which are markdown-based; it adds colors, lines/tables, formatting, etc.
 
-### Optional: `pip questionary tksvg resvg_py markdown tkinterweb json_repair`
+### Optional: `pip pyperclip questionary tksvg resvg_py markdown tkinterweb json_repair`
 1. `pyperclip`: ***Optional***, needed to handle clipboard copy/paste; you won't be able to use CTRL-P, ALT-X or any clipboard feature in the program; CTRL-C, CTRL-X & CTRL-V will still work.
 2. `questionary`: Used to show & handle the options menu in `settings_editor.py`; ***optional*** only if you don't use `settings_editor.py`; thus, you'll have to edit `settings.py` manually.
 3. `tksvg & resvg_py`: These two libraries are used for image generation mode; if you don't use it, this is ***optional***.
