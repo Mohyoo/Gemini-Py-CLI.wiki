@@ -3,14 +3,14 @@ If some of them are missing, you won't necessarily get an error unless you try t
 Reminder: <br>
 A library is just a piece of code; so instead of manually writing your needed code, you just use a ready template; I tried my best to use less dependencies.
 
-### Required: `pip install httpx google-genai prompt_toolkit rich pyperclip`
+### Required: `pip install httpx google-genai prompt_toolkit rich`
 1. `httpx & google-genai`: These two libraries are ***required*** to establish the connection between the client (you) and Google; basically to send messages/files and receive responses.
 2. `prompt_toolkit`: ***Required*** to handle user input (yours); it adds features like custom hotkeys, bottom toolbar, prompt history, syntax highlighting, word suggestion, etc.
 3. `rich`: ***Required*** to handle rich text, mainly Gemini responses which are markdown-based; it adds colors, lines/tables, formatting, etc.
-4. `pyperclip`: ***Required*** to handle clipboard copy/paste (Shall I make it optional? I really don't know).
 
 ### Optional: `pip questionary tksvg resvg_py markdown tkinterweb json_repair`
-1. `questionary`: Used to show & handle the options menu in `settings_editor.py`; ***optional*** only if you don't use `settings_editor.py`; thus, you'll have to edit `settings.py` manually.
-2. `tksvg & resvg_py`: These two libraries are used for image generation mode; if you don't use it, this is ***optional***.
-3. `markdown & tkinterweb`: These two libraries are used by the quick markdown viewer (/viewer command); if you don't use it, this is ***optional***.
-4. `json_repair`: Only needed if the program JSON files (like `chat_history.json & config.json`) get corrupted; this will try to repair them automatically.
+1. `pyperclip`: ***Optional***, needed to handle clipboard copy/paste; you won't be able to use CTRL-P, ALT-X or any clipboard feature in the program; CTRL-C, CTRL-X & CTRL-V will still work.
+2. `questionary`: Used to show & handle the options menu in `settings_editor.py`; ***optional*** only if you don't use `settings_editor.py`; thus, you'll have to edit `settings.py` manually.
+3. `tksvg & resvg_py`: These two libraries are used for image generation mode; if you don't use it, this is ***optional***.
+4. `markdown & tkinterweb`: These two libraries are used by the quick markdown viewer (/viewer command); if you don't use it, this is ***optional***.
+5. `json_repair`: Only needed if the program JSON files (like `chat_history.json & config.json`) get corrupted; this will try to repair them automatically.
