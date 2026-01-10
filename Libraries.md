@@ -6,7 +6,7 @@ A library is just a piece of code; so instead of manually writing your needed co
 ### Required: `pip install httpx google-genai prompt_toolkit rich`
 1. `httpx & google-genai`: These two libraries are ***required*** to establish the connection between the client (you) and Google; basically to send messages/files and receive responses.
 2. `prompt_toolkit`: ***Required*** to handle user input (yours); it adds features like custom hotkeys, bottom toolbar, prompt history, syntax highlighting, word suggestion, etc.
-3. `rich`: ***Required*** to handle rich text, mainly Gemini responses which are markdown-based; it adds colors, lines, formatting, etc.
+3. `rich`: ***Required*** to handle rich text, mainly Gemini responses which are markdown-based; it adds colors, lines/tables, formatting, etc.
 
 ### Optional: `pip pyperclip questionary tksvg resvg_py markdown tkinterweb json_repair`
 1. `pyperclip`: ***Optional***, to handle clipboard copy/paste.
