@@ -13,4 +13,4 @@ A library is just a piece of code; so instead of manually writing your needed co
 2. `questionary`: Used to show & handle the options menu in `settings_editor.py`; ***optional*** only if you don't use `settings_editor.py`; thus, you'll have to edit `settings.py` manually.
 3. `tksvg & resvg_py`: These two libraries are used for image generation mode; if you don't use it, this is ***optional***.
 4. `markdown & tkinterweb`: These two libraries are used by the quick markdown viewer (/viewer command); if you don't use it, this is ***optional***.
-5. `json_repair`: Only needed if the program JSON files (like chat_history.json & config.json) get corrupted; this will try to repair them automatically.
+5. `json_repair`: Only needed if the program JSON files (like `chat_history.json & config.json`) get corrupted; this will try to repair them automatically.
